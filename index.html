@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para vos ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA INICIAL -->
+    <section id="intro" class="screen active">
+        <div class="card intro-card">
+
+            <div class="header-intro">
+                <div class="icon">❤️</div>
+                <div>
+                    <h2>Te tengo una pregunta</h2>
+                    <h3> Mi Mor ❤️</h3>
+
+                </div>
+            </div>
+
+            <div class="big-heart">
+                <img src="heart.gif" alt="gif">
+            </div>
+
+            <p id="introMsg" class="mensaje">
+                Hola Amor... tengo algo especial para ti ❤️
+            </p>
+            <br>
+
+            <button id="comenzar" class="btn-main">
+                ¿Quieres comenzar?
+            </button>
+
+        </div>
+    </section>
+    <!-- PREGUNTA -->
+    <section id="pregunta" class="screen">
+        <div class="card">
+
+            <h2>Mi Mor 💖</h2>
+            <h3>¿Querés ser mi San Valentín?</h3>
+            <p class="lead">
+                💕 Quiero seguir construyendo momentos hermosos con vos,
+                porque mi lugar favorito siempre es a tu lado 💕
+            </p>
+            <p>¡Prometo hacerte muy Feliz!</p>
+
+            <div class="gifs">
+                <img class="pregunta-gif" src="gif/gif1.gif">
+            </div>
+            <div class="botones">
+                <button id="si">Sí 💘</button>
+                <button id="no">No 🙈</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- GALERIA -->
+    <section id="galeria" class="screen">
+        <div class="slider">
+
+            <img id="foto" src="img/2.jpeg">
+
+            <p id="frase" class="frase">
+                Desde que llegaste a mi vida todo es más lindo 💖
+            </p>
+
+            <div class="controls">
+                <button id="prev">←</button>
+                <button id="next">→</button>
+            </div>
+
+        </div>
+
+
+
+    </section>
+    <div id="final" class="final oculto">
+        <h1>Gracias por hacerme tan feliz ❤️</h1>
+        <p>
+            No necesito un día especial para amarte,
+            pero sí un momento especial para decirte
+            que quiero compartir muchos San Valentín con vos.
+        </p>
+        <p class="grande">Te amo muchísimo Mi Vida 💖</p>
+        <div class="gifs">
+            <img class="pregunta-gif" src="gif/gif1.gif">
+        </div>
+
+        <!-- BOTON SORPRESA -->
+        <div class="btn-lugar">
+            <button id="verLugar">📍 Invitacion</button>
+        </div>
+
+        <div id="mensajeLugar" class="mensaje-lugar oculto">
+            <p>
+                Te tengo una sorpresa… ✨<br><br>
+                Esta noche es nuestra 💖<br>
+                Te espero a las <b>19:00</b> lista 😍<br><br>
+                Vamos a cenar a este lugar Juntos 💕:
+            </p>
+
+            <a href="https://maps.app.goo.gl/zrhkUiyVHZZZ9aps8" target="_blank">
+                Ver ubicación 📍
+            </a>
+        </div>
+
+    </div>
+
+
+    <audio id="musica" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+    <div id="flash" class="flash"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
